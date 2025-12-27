@@ -1,0 +1,23 @@
+.fullScreenMap {
+  height: 100vh;
+  width: 100%;
+  margin-top: 0;
+  z-index: 1;
+  transition: all 1000ms ease;
+}
+
+.screenMap {
+  height: 70vh;
+  width: 100%;
+  margin-top: 7rem;
+  z-index: 1;
+  transition: all 1000ms ease;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 15px 5px rgba(0, 0, 0, 0.2);
+}
+ 

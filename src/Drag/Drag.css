@@ -1,0 +1,132 @@
+/* .drag {
+  cursor: move;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  border-radius: 5px;
+  width: 300px;
+} */
+
+.flexTopShow {
+  display: flex;
+  justify-content: space-between;
+} 
+.arrow {
+  cursor: pointer; 
+}
+
+ .arrowIcone {
+  background: none;
+  filter: drop-shadow(2px 2px 3px rgba(0,0,0,0.3));
+}
+
+.drag {
+  cursor: move;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  border-radius: 5px;
+  width: 350px;
+  position: fixed;
+  top: 200px;
+  right: 20px;
+  background: white;
+  z-index: 1000; 
+}
+
+.right-section {
+  margin-left: 15px;
+  background-color: rgba(59, 130, 246, 0.2);
+  padding: 7px;
+  text-align: center;
+  color: #3b82f6;
+  border-radius: 5px;
+}
+
+.left-section p {
+  margin-top: -10px;
+  font-size: 12px;
+  color: rgb(141, 140, 140);
+  margin-bottom: 0;
+}
+
+.flexItem {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.new {
+  border: 0;
+}
+ 
+.input-group-rtl {
+  display: flex;
+  flex-direction: row-reverse;  
+}
+
+.right-section-navgan {
+  margin-left: 15px;
+  background-color: rgba(59, 130, 246, 0.2);
+  padding: 2px 5px;
+  text-align: center;
+  color: #3b82f6;
+  border-radius: 5px;
+}
+
+.cursor-hand {
+  cursor: pointer;
+}
+ 
+#dropDown {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+
+  transition: max-height 0.5s ease, opacity 0.5s ease;
+}
+
+ 
+#dropDown.open {
+  max-height: 500px;  
+  opacity: 1; 
+}
+
+
+/* ------------------ */
+.navgan{
+  margin-top: 20px;
+  margin-right: 5px;
+}
+
+.navganItems{
+  padding: 5px;
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.left-sectionn{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly; 
+}
+
+.leftItem .spanItemLeft {
+  background-color: #dbfce7;
+  border-radius: 30px;
+  padding: 8px;
+  color: #0D542B;
+}
+p.itemDet{
+  margin-top:10px ;
+}
+
+
+.itemRightMargin{
+  margin-right: 10px;
+}
+.navganItems:hover {
+  border-radius: 5px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+ 

@@ -1,0 +1,3 @@
+.leaflet-draw-tooltip {
+  pointer-events: none !important;
+}
