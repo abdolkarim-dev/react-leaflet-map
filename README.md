@@ -3,7 +3,7 @@
 # 🗺 React Leaflet Map Application
 > A production-ready map-based application built with React and Leaflet.
 
-<img src="./assets/preview.png" width="80%" />
+<img src="./public/preview.png" width="80%" />
 
 <br/><br/>
 
